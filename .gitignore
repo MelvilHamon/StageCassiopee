@@ -1,0 +1,33 @@
+# Fichiers Python
+__pycache__/
+*.pyc
+
+# Environnements virtuels
+.venv/
+venv/
+cassiopee.venv/
+
+
+# Embeddings, modèles et gros fichiers
+*.npy
+*.zip
+*.pt
+*.log
+
+# Résultats volumineux
+output/*.csv
+results/*.png
+
+# Données brutes scrappées et Projet cassiopée car il est dejà dans un autre répertoire
+ProjetCassiope
+
+# Checkpoints Jupyter
+.ipynb_checkpoints/
+
+# Fichiers générés temporairement
+*.tmp
+*.bak
+
+# Dossiers IDE
+.vscode/
+.idea/
